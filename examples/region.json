@@ -1,0 +1,13 @@
+{
+  "position": { "lng": 0.5, "lat": 0.5 },
+  "region": {
+    "name": "example square",
+    "vertices": [
+      { "lng": 0, "lat": 0 },
+      { "lng": 1, "lat": 0 },
+      { "lng": 1, "lat": 1 },
+      { "lng": 0, "lat": 1 },
+      { "lng": 0, "lat": 0 }
+    ]
+  }
+}

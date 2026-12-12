@@ -1,0 +1,40 @@
+# Build outputs and exported images
+target/
+build/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+*.tar
+*.tar.gz
+*.log
+hs_err_pid*
+.cache/
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+.aws/
+
+# Operating system and editor files
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated/
+
+# Local preparation workspace
+.portfolio-work/

@@ -1,0 +1,14 @@
+{
+  "orderNo": "EXAMPLE_ORDER",
+  "orderDate": "2025-01-15",
+  "priceTotalInPence": 2400,
+  "pizzasInOrder": [
+    { "name": "R4: Proper Pizza", "priceInPence": 1400 },
+    { "name": "R4: Pineapple & Ham & Cheese", "priceInPence": 900 }
+  ],
+  "creditCardInformation": {
+    "creditCardNumber": "0000000000000000",
+    "creditCardExpiry": "12/30",
+    "cvv": "000"
+  }
+}
