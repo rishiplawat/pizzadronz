@@ -63,6 +63,7 @@ The concurrency check submits 40 tasks on eight threads; each calls `/isAlive` a
 | Maven wrapper | Maven 3.9.9 launched; distribution SHA-256 matched the wrapper properties |
 | Clean build | `mvnw.cmd clean verify` passed on Windows with Microsoft OpenJDK 21.0.12.1, compiling with Java `--release 17`; executable `target/pizzadronz.jar` produced |
 | Default tests | 123 passed, zero failures/errors/skips; four live tests excluded by selection |
+| Java 17 CI | Clean Ubuntu / Temurin Java 17 build passed all 123 offline tests and packaged the JAR; [verified run](https://github.com/rishiplawat/pizzadronz/actions/runs/48954858827) |
 | Live profile | Four tests executed, four DNS-related errors (`UnknownHostException` for the university hostname); not passing or skipped |
 | JAR startup | Started successfully on the default port 8080 |
 | Source startup | `mvnw.cmd spring-boot:run` started successfully with an explicit port 8081; `/isAlive` returned `true` |
@@ -74,4 +75,4 @@ The concurrency check submits 40 tasks on eight threads; each calls `/isAlive` a
 
 The first local build encountered Windows sandbox file-access restrictions in Java's ZIP handling; the same build passed with ordinary host access. The wrapper's initial PowerShell download also failed in the sandbox; the Maven distribution was downloaded separately from its configured Maven Central URL, checksum-verified, and placed in the wrapper cache. These are environment observations, not changes to the wrapper or passing evidence for a fresh Windows download.
 
-GitHub Actions provides a clean Linux/Java 17 build on pushes and pull requests. Its published run result is separate from the local Java 21 result above.
+GitHub Actions builds on pushes and pull requests. Its Java 17 result is recorded separately from the local Java 21 result above. The newly added workflow uses maintained action versions; the original application framework version is unchanged.
