@@ -1,4 +1,4 @@
-# PizzaDronz — Drone Delivery Simulator and Java REST API
+# PizzaDronz - Drone Delivery Simulator and Java REST API
 
 PizzaDronz is an individual university project for simulating pizza deliveries by drone in Edinburgh. The Spring Boot service validates orders against restaurant menus and opening days, calculates routes to Appleton Tower, and returns coordinates or GeoJSON for visualisation. It also exposes the geometry operations used by the simulation.
 
